@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `0cd6f470b98de75816195f1b7bdc72f1ac872be4`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `6ecd33de59919aee26ab2c4baf51467175ab0f24`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为WASM 组件规范 ABI 适配器生成器，按扁平参数上限（MAX_FLAT_PARAMS=16）与 realloc 需求规划提升/降级策略。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 13 个，为假的有 11 个。
 - 输入边界为扁平参数个数 0..20、是否含线性内存参数与是否提供 cabi_realloc 共 40 组适配器规划。

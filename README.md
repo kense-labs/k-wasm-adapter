@@ -1,6 +1,6 @@
 # k-wasm-adapter
 
-K1056 · 组件适配器生成 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1056 · 组件适配器生成 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 WASM 组件规范 ABI 适配器生成器，按扁平参数上限（MAX_FLAT_PARAMS=16）与 realloc 需求规划提升/降级策略。
 
@@ -11,7 +11,7 @@ WASM 组件规范 ABI 适配器生成器，按扁平参数上限（MAX_FLAT_PARA
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import wasm_adapter;`：
 
 ```sh
-k add kense-labs/k-wasm-adapter --version "^0.1.0"
+k add kense-labs/k-wasm-adapter --version "^0.1.1"
 k lock
 k audit
 ```
