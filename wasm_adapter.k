@@ -1,7 +1,7 @@
 namespace wasm_adapter;
 
 import std;
-import .internal.core;
+import .internal.wasm_adapter_core;
 
 struct AdapterPlan {
     ok:            bool = false,
@@ -22,7 +22,7 @@ fn generate_adapter(flat_params: i64, has_list: bool, has_realloc: bool) -> Adap
         return AdapterPlan { ok: false, rc: 1, .. };
     }
     let use_indirect = flat_params > 16;
-    let needs_mem = core::need_memory(has_list, use_indirect);
+    let needs_mem = wasm_adapter_core::need_memory(has_list, use_indirect);
     if needs_mem && !has_realloc {
         return AdapterPlan { ok: false, rc: 2, .. };
     }

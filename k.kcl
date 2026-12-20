@@ -1,6 +1,6 @@
 package {
     name = "wasm_adapter"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K1056 K 组件适配器生成 (系统互操作 / 可移植运行时)"
