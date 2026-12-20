@@ -1,0 +1,7 @@
+namespace core;
+
+import std;
+
+fn need_memory(has_string_or_list: bool, indirect: bool) -> bool {
+    return has_string_or_list || indirect;
+}

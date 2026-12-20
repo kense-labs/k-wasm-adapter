@@ -1,0 +1,8 @@
+{
+  "scope": "WASM 组件规范 ABI 适配器生成器，按扁平参数上限（MAX_FLAT_PARAMS=16）与 realloc 需求规划提升/降级策略。",
+  "domain": "扁平参数个数 0..20、是否含线性内存参数与是否提供 cabi_realloc 共 40 组适配器规划。",
+  "mutant": [
+    "    let use_indirect = flat_params > 16;",
+    "    let use_indirect = flat_params >= 16;"
+  ]
+}
