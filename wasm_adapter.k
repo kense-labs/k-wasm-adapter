@@ -11,13 +11,13 @@ struct AdapterPlan {
     core_params:   i64  = 0,
 }
 
-fn adapter_diagnostic(rc: i64) -> const u8[:] {
+inline fn adapter_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "negative flat parameter count"; }
     return "adapter requires cabi_realloc export for linear memory lowering";
 }
 
-fn generate_adapter(flat_params: i64, has_list: bool, has_realloc: bool) -> AdapterPlan {
+inline fn generate_adapter(flat_params: i64, has_list: bool, has_realloc: bool) -> AdapterPlan {
     if flat_params < 0 {
         return AdapterPlan { ok: false, rc: 1, .. };
     }
